@@ -1,0 +1,29 @@
+{
+  "eyebrow": "Contacta a AreaScript",
+  "title": "¿Tienes un proyecto u oportunidad en mente?",
+  "description": "Abierto a roles de ingeniería de software, colaboraciones de arquitectura técnica y proyectos seleccionados de producto full-stack.",
+  "copyEmail": "Copiar correo",
+  "copied": "Copiado",
+  "channels": {
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "caseStudies": "Casos de estudio"
+  },
+  "form": {
+    "name": "Nombre",
+    "namePlaceholder": "Tu nombre",
+    "email": "Correo",
+    "emailPlaceholder": "tu@empresa.com",
+    "message": "Proyecto o consulta",
+    "messagePlaceholder": "Describe brevemente el producto, el reto de ingeniería o el rol...",
+    "errorRequired": "Completa tu nombre, correo y mensaje.",
+    "errorEmail": "Ingresa un correo válido.",
+    "directReply": "Respuesta directa vía {email}",
+    "submit": "Enviar mensaje",
+    "successTitle": "Mensaje listo para AreaScript.",
+    "successBody": "Gracias, {name}. Como este portafolio corre del lado del cliente sin relay de correo, puedes enviar tu mensaje directo desde tu cliente de correo.",
+    "openEmail": "Abrir en app de correo",
+    "newMessage": "Nuevo mensaje",
+    "subjectPrefix": "Consulta AreaScript"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "eyebrow": "Engineering Stack & Architecture",
+  "title": "Four core pillars built to work as one system.",
+  "filters": {
+    "aria": "Filter engineering stack pillars",
+    "all": "All Pillars",
+    "client": "Client & Mobile",
+    "backend": "Backend & Data",
+    "cloud": "Cloud & DevOps"
+  },
+  "labels": {
+    "coreTech": "Core Technologies",
+    "focus": "Engineering Focus"
+  },
+  "pillars": {
+    "mobile": {
+      "index": "01",
+      "focus": "Cross-Platform Native Feel",
+      "title": "Mobile Engineering",
+      "description": "Production iOS and Android applications engineered from a single codebase with disciplined state management, smooth animations, and Play Store release experience.",
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Google Play Console",
+        "REST & Streams"
+      ],
+      "practices": [
+        "Clean feature-first architecture",
+        "Battery-conscious geolocation & maps",
+        "Offline resilience and graceful error states"
+      ]
+    },
+    "web": {
+      "index": "02",
+      "focus": "Operational Consoles & Platforms",
+      "title": "Full-Stack Web",
+      "description": "Modern web platforms and administrative dashboards built for clarity, predictable state, and strong TypeScript ergonomics.",
+      "technologies": [
+        "Next.js",
+        "Angular",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "practices": [
+        "Modular component architecture",
+        "Role-aware dashboard interfaces",
+        "Accessible, responsive layouts"
+      ]
+    },
+    "backend": {
+      "index": "03",
+      "focus": "Distributed Services & Storage",
+      "title": "Backend & Spatial Data",
+      "description": "Transactional backend APIs designed for correctness, geospatial querying, and maintainable domain boundaries across mobile and web clients.",
+      "technologies": [
+        "Java Spring Boot",
+        "Node.js",
+        "PostgreSQL",
+        "PostGIS"
+      ],
+      "practices": [
+        "Spatial indexing & proximity queries",
+        "Strict schema validation & API contracts",
+        "Stateless authentication & server security"
+      ]
+    },
+    "cloud": {
+      "index": "04",
+      "focus": "Containers & Delivery Automation",
+      "title": "Cloud & DevOps",
+      "description": "Repeatable build, containerization, and cloud deployment workflows bridging local engineering environments with production reliability.",
+      "technologies": [
+        "AWS",
+        "Docker",
+        "CI/CD Pipelines",
+        "Linux"
+      ],
+      "practices": [
+        "Multi-service container orchestration",
+        "Automated build & release pipelines",
+        "Cloud architecture cost & fault planning"
+      ]
+    }
+  }
+}

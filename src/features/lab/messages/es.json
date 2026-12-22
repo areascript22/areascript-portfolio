@@ -1,0 +1,73 @@
+{
+  "eyebrow": "El Lab · Juegos Indie & Sandbox",
+  "title": "Donde la disciplina de ingeniería empezó en el juego.",
+  "description": "Antes de los backends distribuidos y las plataformas cloud, AreaScript tomó forma publicando juegos ligeros en Google Play. El Lab sigue siendo nuestro sandbox dedicado a builds de juegos pasados, estudios de shaders y futuros proyectos indie.",
+  "cta": "Explorar el Lab",
+  "modal": {
+    "label": "Sandbox de I+D · Juegos Indie",
+    "title": "El Lab y Juegos Indie",
+    "subtitle": "Donde empezó AreaScript—un sandbox reservado para experimentos en tiempo real, lanzamientos tempranos en Play Store y futuros proyectos de juegos hobby."
+  },
+  "roadmap": {
+    "aria": "Certificaciones y hoja de ruta técnica",
+    "title": "Certificaciones y hoja de ruta técnica",
+    "subtitle": "Rutas de estudio activas y prioridades de arquitectura"
+  },
+  "items": {
+    "play-archive": {
+      "phase": "Archivo origen",
+      "title": "Primeros lanzamientos en Play Store",
+      "genre": "Juegos móviles y prototipos arcade",
+      "description": "AreaScript comenzó publicando juegos móviles ligeros en Google Play—afinando instintos sobre presupuesto de frames, respuesta táctil, claridad de UI y despliegue end-to-end en la tienda.",
+      "engine": "Motores de juego · Publicación móvil"
+    },
+    "spatial-sandbox": {
+      "phase": "Sandbox activo",
+      "title": "Pruebas espaciales y de shaders en tiempo real",
+      "genre": "Sistemas interactivos",
+      "description": "Pequeños experimentos de fin de semana explorando matemática de cámara isométrica, geometría procedural ligera e interacciones físicas táctiles que mantienen vivo el juego de la ingeniería.",
+      "engine": "Matemática 3D · Prototipos"
+    },
+    "future-indie": {
+      "phase": "Concepto próximo",
+      "title": "Futuros proyectos indie hobby",
+      "genre": "Estrategia minimalista y puzzle",
+      "description": "Espacio reservado del estudio para juegos indie enfocados sin bloat—combinando estética arquitectónica nítida con loops mecánicos precisos.",
+      "engine": "Notas de diseño · I+D"
+    }
+  },
+  "roadmapItems": [
+    {
+      "index": "01",
+      "title": "Arquitectura Cloud en AWS",
+      "detail": "Ruta de certificación estructurada cubriendo IAM, redes VPC, contenedores ECS, RDS y patrones de diseño tolerantes a fallos.",
+      "stage": "Enfoque actual"
+    },
+    {
+      "index": "02",
+      "title": "Ajuste geoespacial y PostGIS",
+      "detail": "Profundizando en indexado espacial, abstracciones de ruteo y almacenamiento de ubicación de alto rendimiento para sistemas de movilidad.",
+      "stage": "I+D aplicada"
+    },
+    {
+      "index": "03",
+      "title": "Entrega automatizada y CI/CD",
+      "detail": "Estandarizando builds Docker repetibles, quality gates y pipelines de release sin fricción para móvil/backend.",
+      "stage": "Práctica continua"
+    }
+  ],
+  "principles": [
+    {
+      "title": "Sistemas sobre pantallas aisladas",
+      "body": "Cada app móvil o interfaz se diseña junto al esquema de datos, contrato de API y modelo de despliegue que la sostiene."
+    },
+    {
+      "title": "Oficio que se entrega",
+      "body": "Desde los primeros juegos en Google Play hasta ReadMind AI, los productos se construyen para cruzar la meta y llegar a manos reales."
+    },
+    {
+      "title": "Claridad y mantenibilidad",
+      "body": "Código legible, tipos estrictos, contenedores predecibles e interfaces sobrias diseñadas para durar más allá de la versión uno."
+    }
+  ]
+}
