@@ -1,0 +1,29 @@
+{
+  "eyebrow": "Contact AreaScript",
+  "title": "Have a project or opportunity in mind?",
+  "description": "Open to software engineering roles, technical architecture collaborations, and selected full-stack product engagements.",
+  "copyEmail": "Copy Email",
+  "copied": "Copied",
+  "channels": {
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "caseStudies": "Case Studies"
+  },
+  "form": {
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "email": "Email",
+    "emailPlaceholder": "you@company.com",
+    "message": "Project or Inquiry",
+    "messagePlaceholder": "Briefly describe the product, engineering challenge, or role...",
+    "errorRequired": "Please complete your name, email address, and project message.",
+    "errorEmail": "Please enter a valid email address.",
+    "directReply": "Direct reply via {email}",
+    "submit": "Send Message",
+    "successTitle": "Message drafted for AreaScript.",
+    "successBody": "Thanks, {name}. Because this portfolio runs client-side without a mail relay, you can send your note directly via your email client below.",
+    "openEmail": "Open in Email App",
+    "newMessage": "New Message",
+    "subjectPrefix": "AreaScript Inquiry"
+  }
+}

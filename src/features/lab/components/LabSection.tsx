@@ -3,11 +3,14 @@
 import { useState } from "react";
 import Image from "next/image";
 import { ArrowUpRight, Gamepad2 } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { IMAGES } from "@/lib/constants";
 import { Modal, ModalHeader } from "@/components/ui/Modal";
 import { LAB_PROJECTS } from "../data/lab";
 
 export function LabSection() {
+  const t = useTranslations("Lab");
+  const tCommon = useTranslations("Common");
   const [open, setOpen] = useState(false);
 
   return (
@@ -30,14 +33,12 @@ export function LabSection() {
               <div className="max-w-xl">
                 <div className="inline-flex items-center gap-2 text-xs font-medium text-[#38BDF8] mb-3.5">
                   <Gamepad2 className="w-4 h-4" />
-                  <span>The Lab · Indie Games &amp; Sandbox</span>
+                  <span>{t("eyebrow")}</span>
                 </div>
                 <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-[-0.02em] text-white">
-                  Where engineering discipline began in play.
+                  {t("title")}
                 </h2>
-                <p className="mt-4 text-[15px] leading-[1.65] text-slate-300">
-                  Before distributed backends and cloud platforms, AreaScript took shape publishing lightweight games to Google Play. The Lab remains our dedicated sandbox for past game builds, shader studies, and future indie hobby projects.
-                </p>
+                <p className="mt-4 text-[15px] leading-[1.65] text-slate-300">{t("description")}</p>
               </div>
 
               <div className="shrink-0">
@@ -46,7 +47,7 @@ export function LabSection() {
                   onClick={() => setOpen(true)}
                   className="inline-flex items-center gap-2.5 px-6 py-3.5 text-sm font-medium text-white border border-white/25 bg-[#101218]/75 backdrop-blur-md rounded-md hover:bg-white/10 hover:border-white/45 transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
                 >
-                  <span>Explore the Lab</span>
+                  <span>{t("cta")}</span>
                   <ArrowUpRight className="w-4 h-4" />
                 </button>
               </div>
@@ -55,8 +56,8 @@ export function LabSection() {
         </div>
       </section>
 
-      <Modal open={open} onClose={() => setOpen(false)} ariaLabel="The Lab and Indie Games">
-        <ModalHeader label={<span>R&amp;D Sandbox · Indie Games</span>} onClose={() => setOpen(false)} />
+      <Modal open={open} onClose={() => setOpen(false)} ariaLabel={t("modal.title")}>
+        <ModalHeader label={<span>{t("modal.label")}</span>} onClose={() => setOpen(false)} closeLabel={tCommon("close")} />
         <div>
           <div className="relative h-52 sm:h-64 w-full overflow-hidden border-b border-[#1F242D] bg-[#08090C]">
             <Image
@@ -68,10 +69,8 @@ export function LabSection() {
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#0D1016]/95 via-[#0D1016]/70 to-[#0D1016]/25" />
             <div className="absolute inset-0 flex flex-col justify-end p-6 sm:p-8">
-              <h2 className="font-display text-3xl font-semibold tracking-tight text-white">The Lab &amp; Indie Games</h2>
-              <p className="mt-2 text-sm sm:text-base text-slate-300 max-w-xl">
-                Where AreaScript started—a sandbox reserved for real-time experiments, early Play Store releases, and future hobby game projects.
-              </p>
+              <h2 className="font-display text-3xl font-semibold tracking-tight text-white">{t("modal.title")}</h2>
+              <p className="mt-2 text-sm sm:text-base text-slate-300 max-w-xl">{t("modal.subtitle")}</p>
             </div>
           </div>
 
@@ -80,13 +79,13 @@ export function LabSection() {
               {LAB_PROJECTS.map((item) => (
                 <div key={item.id} className="py-5 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-6 items-baseline">
                   <div className="md:col-span-3">
-                    <span className="font-mono-tech text-xs text-[#38BDF8]">{item.phase}</span>
+                    <span className="font-mono-tech text-xs text-[#38BDF8]">{t(`items.${item.id}.phase`)}</span>
                   </div>
                   <div className="md:col-span-6">
-                    <h3 className="font-display text-lg font-semibold text-white">{item.title}</h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-slate-400">{item.description}</p>
+                    <h3 className="font-display text-lg font-semibold text-white">{t(`items.${item.id}.title`)}</h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-slate-400">{t(`items.${item.id}.description`)}</p>
                   </div>
-                  <div className="md:col-span-3 text-xs font-mono-tech text-slate-400 md:text-right">{item.engine}</div>
+                  <div className="md:col-span-3 text-xs font-mono-tech text-slate-400 md:text-right">{t(`items.${item.id}.engine`)}</div>
                 </div>
               ))}
             </div>
@@ -97,7 +96,7 @@ export function LabSection() {
                 onClick={() => setOpen(false)}
                 className="px-5 py-2.5 text-sm font-medium text-white border border-[#1F242D] rounded-md hover:border-slate-500 transition-colors whitespace-nowrap shrink-0"
               >
-                Back to Portfolio
+                {tCommon("backToPortfolio")}
               </button>
             </div>
           </div>

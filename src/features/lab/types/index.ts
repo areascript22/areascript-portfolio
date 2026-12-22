@@ -1,10 +1,5 @@
 export interface LabProject {
-  id: string;
-  phase: string;
-  title: string;
-  genre: string;
-  description: string;
-  engine: string;
+  id: "play-archive" | "spatial-sandbox" | "future-indie";
 }
 
 export interface RoadmapFocus {

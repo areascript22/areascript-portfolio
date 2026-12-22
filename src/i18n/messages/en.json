@@ -1,0 +1,61 @@
+{
+  "Metadata": {
+    "title": "AreaScript — Software Engineering Studio & Portfolio",
+    "description": "AreaScript is a software engineering studio and portfolio building scalable mobile applications, distributed backends, and cloud-ready platforms.",
+    "ogDescription": "Engineering scalable software & digital systems. Featuring TaxiGo, ReadMind AI, cloud architecture, and indie game experiments."
+  },
+  "Common": {
+    "close": "Close",
+    "copied": "Copied",
+    "copyEmail": "Copy email",
+    "backToPortfolio": "Back to Portfolio",
+    "openEmailApp": "Open in Email App",
+    "newMessage": "New Message"
+  },
+  "Layout": {
+    "brandAria": "AreaScript home",
+    "nav": {
+      "projects": "Projects",
+      "stack": "Stack",
+      "lab": "Lab",
+      "contact": "Contact",
+      "primary": "Primary navigation",
+      "mobile": "Mobile navigation"
+    },
+    "menuOpen": "Open navigation menu",
+    "menuClose": "Close navigation menu",
+    "cta": "Get in Touch",
+    "footer": {
+      "rights": "© 2026 AreaScript",
+      "projects": "Projects",
+      "stack": "Stack",
+      "lab": "Lab"
+    },
+    "langSwitcher": {
+      "label": "Language",
+      "es": "ES",
+      "en": "EN"
+    }
+  },
+  "Hero": {
+    "eyebrow": "AreaScript · Independent Software Engineering Studio",
+    "titleLine1": "Engineering Scalable",
+    "titleLine2": "Software & Digital Systems.",
+    "subtitle": "Designing and shipping cross-platform mobile applications, distributed backends, and cloud-ready platforms — engineered for clarity, durability, and real-world scale.",
+    "primaryCta": "View Projects",
+    "secondaryCta": "About AreaScript",
+    "aboutLabel": "Studio Profile · AreaScript",
+    "aboutTitle": "Built as an independent software engineering studio.",
+    "aboutBody1": "AreaScript is the personal studio and engineering portfolio of a Software Engineer focused on shipping full-stack products — combining cross-platform mobile interfaces, resilient backend APIs, spatial databases, and cloud infrastructure.",
+    "aboutBody2": "Rooted in early indie game development and Google Play publishing, the studio applies that same obsession with responsiveness, spatial clarity, and end-to-end execution to modern business software and AI-assisted platforms.",
+    "aboutCta": "Start a Conversation",
+    "stats": {
+      "focusLabel": "Focus",
+      "focusValue": "Full-stack product engineering",
+      "coreLabel": "Core",
+      "coreValue": "Mobile · Backend · Cloud",
+      "infraLabel": "Approach",
+      "infraValue": "Clear systems, built to last"
+    }
+  }
+}

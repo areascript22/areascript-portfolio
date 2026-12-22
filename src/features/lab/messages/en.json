@@ -1,0 +1,73 @@
+{
+  "eyebrow": "The Lab · Indie Games & Sandbox",
+  "title": "Where engineering discipline began in play.",
+  "description": "Before distributed backends and cloud platforms, AreaScript took shape publishing lightweight games to Google Play. The Lab remains our dedicated sandbox for past game builds, shader studies, and future indie hobby projects.",
+  "cta": "Explore the Lab",
+  "modal": {
+    "label": "R&D Sandbox · Indie Games",
+    "title": "The Lab & Indie Games",
+    "subtitle": "Where AreaScript started—a sandbox reserved for real-time experiments, early Play Store releases, and future hobby game projects."
+  },
+  "roadmap": {
+    "aria": "Certification and Engineering Roadmap",
+    "title": "Certification & Technical Roadmap",
+    "subtitle": "Active engineering study paths & architecture priorities"
+  },
+  "items": {
+    "play-archive": {
+      "phase": "Origin Archive",
+      "title": "Early Play Store Releases",
+      "genre": "Mobile Games & Arcade Prototypes",
+      "description": "AreaScript began by shipping lightweight mobile games to Google Play—sharpening instincts around frame budgets, touch responsiveness, UI clarity, and end-to-end store deployment.",
+      "engine": "Game Engines · Mobile Publishing"
+    },
+    "spatial-sandbox": {
+      "phase": "Active Sandbox",
+      "title": "Real-Time Spatial & Shader Tests",
+      "genre": "Interactive Systems",
+      "description": "Small weekend experiments exploring isometric camera math, lightweight procedural geometry, and tactile physics interactions that keep engineering play alive.",
+      "engine": "3D Math · Prototypes"
+    },
+    "future-indie": {
+      "phase": "Upcoming Concept",
+      "title": "Future Indie Hobby Projects",
+      "genre": "Minimalist Strategy & Puzzle",
+      "description": "Reserved studio space for focused indie games built without bloat—combining crisp architectural aesthetics with tight mechanical loops.",
+      "engine": "Design Notes · R&D"
+    }
+  },
+  "roadmapItems": [
+    {
+      "index": "01",
+      "title": "AWS Cloud Architecture",
+      "detail": "Structured certification path covering IAM, VPC networking, ECS containers, RDS, and fault-tolerant design patterns.",
+      "stage": "Current Focus"
+    },
+    {
+      "index": "02",
+      "title": "Geospatial & PostGIS Tuning",
+      "detail": "Deepening spatial indexing, routing abstractions, and high-throughput location storage for mobility systems.",
+      "stage": "Applied R&D"
+    },
+    {
+      "index": "03",
+      "title": "Automated Delivery & CI/CD",
+      "detail": "Standardizing repeatable Docker builds, test gates, and zero-friction mobile/backend release pipelines.",
+      "stage": "Ongoing Practice"
+    }
+  ],
+  "principles": [
+    {
+      "title": "Systems Over Isolated Screens",
+      "body": "Every mobile app or interface is designed alongside the data schema, API contract, and deployment model that sustains it."
+    },
+    {
+      "title": "Shipped Craft",
+      "body": "From early Google Play game releases to ReadMind AI, products are built to cross the finish line into real users' hands."
+    },
+    {
+      "title": "Clarity & Maintainability",
+      "body": "Readable codebases, strict types, predictable containers, and restrained interfaces engineered to endure beyond version one."
+    }
+  ]
+}

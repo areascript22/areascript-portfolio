@@ -48,9 +48,11 @@ export function Modal({ open, onClose, ariaLabel, children }: ModalProps) {
 export function ModalHeader({
   label,
   onClose,
+  closeLabel,
 }: {
   label: ReactNode;
   onClose: () => void;
+  closeLabel: string;
 }) {
   return (
     <div className="sticky top-0 z-10 flex items-center justify-between px-6 py-4 bg-[#0D1016]/95 backdrop-blur-md border-b border-[#1F242D]">
@@ -58,7 +60,7 @@ export function ModalHeader({
       <button
         type="button"
         onClick={onClose}
-        aria-label="Close modal"
+        aria-label={closeLabel}
         className="inline-flex items-center justify-center w-9 h-9 rounded-md text-slate-400 hover:text-white hover:bg-white/5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
       >
         <X className="w-5 h-5" />

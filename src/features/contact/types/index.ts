@@ -1,5 +1,5 @@
 export interface ContactChannel {
-  label: string;
+  labelKey: "github" | "linkedin" | "caseStudies";
   href: string;
   external?: boolean;
 }

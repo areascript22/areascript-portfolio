@@ -1,0 +1,85 @@
+{
+  "eyebrow": "Stack de ingeniería y arquitectura",
+  "title": "Cuatro pilares clave diseñados para funcionar como un solo sistema.",
+  "filters": {
+    "aria": "Filtrar pilares del stack de ingeniería",
+    "all": "Todos",
+    "client": "Cliente y móvil",
+    "backend": "Backend y datos",
+    "cloud": "Cloud y DevOps"
+  },
+  "labels": {
+    "coreTech": "Tecnologías core",
+    "focus": "Enfoque de ingeniería"
+  },
+  "pillars": {
+    "mobile": {
+      "index": "01",
+      "focus": "Sensación nativa multiplataforma",
+      "title": "Ingeniería móvil",
+      "description": "Aplicaciones iOS y Android en producción desde una sola base de código, con manejo de estado disciplinado, animaciones fluidas y experiencia de publicación en Play Store.",
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Google Play Console",
+        "REST & Streams"
+      ],
+      "practices": [
+        "Arquitectura limpia feature-first",
+        "Geolocalización y mapas eficientes en batería",
+        "Resiliencia offline y manejo elegante de errores"
+      ]
+    },
+    "web": {
+      "index": "02",
+      "focus": "Consolas operativas y plataformas",
+      "title": "Web full-stack",
+      "description": "Plataformas web modernas y dashboards administrativos construidos para claridad, estado predecible y una ergonomía sólida en TypeScript.",
+      "technologies": [
+        "Next.js",
+        "Angular",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "practices": [
+        "Arquitectura modular de componentes",
+        "Interfaces de dashboard con roles",
+        "Layouts accesibles y responsivos"
+      ]
+    },
+    "backend": {
+      "index": "03",
+      "focus": "Servicios distribuidos y almacenamiento",
+      "title": "Backend y datos espaciales",
+      "description": "APIs backend transaccionales diseñadas para corrección, consultas geoespaciales y límites de dominio mantenibles entre clientes móvil y web.",
+      "technologies": [
+        "Java Spring Boot",
+        "Node.js",
+        "PostgreSQL",
+        "PostGIS"
+      ],
+      "practices": [
+        "Indexado espacial y consultas de proximidad",
+        "Validación estricta de esquemas y contratos API",
+        "Autenticación stateless y seguridad server-side"
+      ]
+    },
+    "cloud": {
+      "index": "04",
+      "focus": "Contenedores y automatización de entrega",
+      "title": "Cloud y DevOps",
+      "description": "Flujos repetibles de build, contenedorización y despliegue cloud que conectan entornos locales con confiabilidad en producción.",
+      "technologies": [
+        "AWS",
+        "Docker",
+        "Pipelines CI/CD",
+        "Linux"
+      ],
+      "practices": [
+        "Orquestación de contenedores multi-servicio",
+        "Pipelines automatizados de build y release",
+        "Planeación de costos y tolerancia a fallos en cloud"
+      ]
+    }
+  }
+}

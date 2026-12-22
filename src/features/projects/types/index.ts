@@ -4,29 +4,27 @@ export interface ArchitectureLayer {
   stack: string;
 }
 
+export interface CaseStudyHighlight {
+  heading: string;
+  detail: string;
+}
+
 export interface CaseStudy {
   id: "taxigo" | "readmind";
+  image: string;
+  techStack: string[];
+  colSpan: "wide" | "narrow";
+}
+
+export interface CaseStudyCopy {
   index: string;
   category: string;
   title: string;
   subtitle: string;
   description: string;
   statusText: string;
-  image: string;
   imageAlt: string;
-  techStack: string[];
-  colSpan: "wide" | "narrow";
   overview: string;
-  highlights: {
-    heading: string;
-    detail: string;
-  }[];
+  highlights: CaseStudyHighlight[];
   architecture: ArchitectureLayer[];
-  repoLabel: string;
 }
-
-export type ModalState =
-  | { type: "closed" }
-  | { type: "case-study"; project: CaseStudy }
-  | { type: "about" }
-  | { type: "lab" };

@@ -3,8 +3,9 @@
 import { useState } from "react";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { CASE_STUDIES } from "../data/projects";
-import type { CaseStudy } from "../types";
+import type { CaseStudy, CaseStudyCopy } from "../types";
 import { ProjectModal } from "./ProjectModal";
 
 function ProjectCard({
@@ -14,6 +15,9 @@ function ProjectCard({
   project: CaseStudy;
   onSelect: (project: CaseStudy) => void;
 }) {
+  const t = useTranslations("Projects");
+  const c = t.raw(`items.${project.id}`) as CaseStudyCopy;
+
   return (
     <article
       className={`group flex flex-col h-full bg-[#101218] border border-[#1F242D] rounded-lg overflow-hidden transition-colors duration-200 hover:border-[#2B7FFF]/60 ${
@@ -23,12 +27,12 @@ function ProjectCard({
       <button
         type="button"
         onClick={() => onSelect(project)}
-        aria-label={`Inspect ${project.title} architecture`}
+        aria-label={t("inspectAria", { title: c.title })}
         className="relative w-full h-64 sm:h-72 lg:h-[340px] bg-[#0B0D12] overflow-hidden border-b border-[#1F242D] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#38BDF8]"
       >
         <Image
           src={project.image}
-          alt={project.imageAlt}
+          alt={c.imageAlt}
           fill
           sizes={project.colSpan === "wide" ? "(min-width: 1024px) 58vw, 100vw" : "(min-width: 1024px) 42vw, 100vw"}
           className="object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.03]"
@@ -39,17 +43,17 @@ function ProjectCard({
       <div className="flex flex-col flex-1 p-6 sm:p-8">
         <div className="flex items-center justify-between gap-4 text-xs text-slate-400">
           <span>
-            <span className="font-mono-tech text-slate-300">{project.index}</span>
+            <span className="font-mono-tech text-slate-300">{c.index}</span>
             <span className="mx-2 text-slate-600" aria-hidden="true">·</span>
-            <span>{project.category}</span>
+            <span>{c.category}</span>
           </span>
-          <span className="text-[#38BDF8] whitespace-nowrap shrink-0">{project.statusText}</span>
+          <span className="text-[#38BDF8] whitespace-nowrap shrink-0">{c.statusText}</span>
         </div>
 
         <h3 className="mt-4 font-display text-2xl sm:text-3xl font-semibold tracking-tight text-white">
-          {project.title}
+          {c.title}
         </h3>
-        <p className="mt-3 text-[15px] leading-[1.65] text-slate-300 max-w-[58ch]">{project.description}</p>
+        <p className="mt-3 text-[15px] leading-[1.65] text-slate-300 max-w-[58ch]">{c.description}</p>
 
         <div className="mt-6 pt-5 border-t border-[#1F242D] flex flex-wrap items-center gap-x-2.5 gap-y-1.5 text-xs font-mono-tech text-slate-400">
           {project.techStack.map((tech, idx) => (
@@ -66,7 +70,7 @@ function ProjectCard({
             onClick={() => onSelect(project)}
             className="inline-flex items-center gap-2 text-sm font-medium text-white group-hover:text-[#38BDF8] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] rounded-sm"
           >
-            <span>Explore Case Study</span>
+            <span>{t("explore")}</span>
             <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </button>
         </div>
@@ -76,6 +80,7 @@ function ProjectCard({
 }
 
 export function ProjectsSection() {
+  const t = useTranslations("Projects");
   const [selected, setSelected] = useState<CaseStudy | null>(null);
 
   const handleNavigateContact = (subject?: string) => {
@@ -100,14 +105,12 @@ export function ProjectsSection() {
         <div className="relative max-w-7xl mx-auto px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 lg:mb-16">
             <div className="max-w-2xl">
-              <p className="text-sm font-medium text-[#38BDF8] mb-3">Featured Case Studies</p>
+              <p className="text-sm font-medium text-[#38BDF8] mb-3">{t("eyebrow")}</p>
               <h2 className="font-display text-3xl sm:text-4xl lg:text-[42px] font-semibold leading-[1.12] tracking-[-0.025em] text-white">
-                End-to-end systems engineered for production.
+                {t("title")}
               </h2>
             </div>
-            <p className="text-sm sm:text-[15px] leading-relaxed text-slate-400 max-w-md">
-              Select either project to inspect the full architecture layers, client boundaries, and backend infrastructure.
-            </p>
+            <p className="text-sm sm:text-[15px] leading-relaxed text-slate-400 max-w-md">{t("lead")}</p>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">

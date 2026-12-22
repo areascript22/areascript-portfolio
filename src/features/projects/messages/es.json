@@ -1,0 +1,117 @@
+{
+  "eyebrow": "Casos de estudio destacados",
+  "title": "Sistemas end-to-end diseñados para producción.",
+  "lead": "Selecciona un proyecto para inspeccionar las capas de arquitectura, límites de cliente e infraestructura backend.",
+  "inspectAria": "Inspeccionar arquitectura de {title}",
+  "explore": "Explorar caso de estudio",
+  "modal": {
+    "overview": "Resumen del sistema",
+    "highlights": "Puntos clave de ingeniería",
+    "architecture": "Desglose de arquitectura",
+    "interest": "¿Te interesa la arquitectura detrás de {title}?",
+    "discuss": "Hablar de este sistema",
+    "close": "Cerrar"
+  },
+  "items": {
+    "taxigo": {
+      "index": "01",
+      "category": "Plataforma de movilidad distribuida",
+      "title": "TaxiGo",
+      "subtitle": "Ecosistema de ride-hailing full-stack en móvil, web de operaciones y backend espacial.",
+      "description": "Infraestructura de ride-hailing end-to-end que une apps Flutter separadas para Pasajero y Conductor, una API core en Java Spring Boot respaldada por consultas geoespaciales en PostgreSQL/PostGIS, y un dashboard de operaciones en Angular empaquetado con Docker.",
+      "statusText": "Ecosistema Full-Stack",
+      "imageAlt": "Dos smartphones de titanio oscuro mostrando mapas de rutas azules minimalistas junto a un monitor de analítica de flota en modo oscuro",
+      "overview": "TaxiGo fue diseñado para resolver el ciclo completo del despacho urbano como una plataforma unificada y lista para contenedores. En lugar de una demo aislada, cada superficie cliente se conecta a una capa de dominio Spring Boot limpia, diseñada para matching espacial, consistencia de estado de viajes y administración de flota.",
+      "highlights": [
+        {
+          "heading": "Clientes móviles duales",
+          "detail": "Aplicaciones Flutter dedicadas para la reserva de viajes del pasajero y la aceptación en vivo del conductor, navegación de rutas y transiciones de estado."
+        },
+        {
+          "heading": "Motor de despacho geoespacial",
+          "detail": "PostgreSQL con PostGIS indexa coordenadas de conductores y radios de recogida directamente en la base de datos para búsquedas de proximidad rápidas."
+        },
+        {
+          "heading": "Web de operaciones",
+          "detail": "Dashboard administrativo en Angular que permite a los despachadores monitorear viajes activos, registros de conductores, disponibilidad de flota y métricas del servicio."
+        },
+        {
+          "heading": "Despliegue contenedorizado",
+          "detail": "Configuración Docker multi-servicio que mantiene backend, base geoespacial y consola web reproducibles de local a la nube."
+        }
+      ],
+      "architecture": [
+        {
+          "layer": "Capa móvil cliente",
+          "summary": "Flujos de reserva para pasajeros y gestión de estado de viaje para conductores con UI de mapas responsiva.",
+          "stack": "Flutter · Dart · REST / Streams en tiempo real"
+        },
+        {
+          "layer": "Servicio backend core",
+          "summary": "Servicios de dominio para matching, estimación de tarifa, autenticación y reglas del ciclo de vida del viaje.",
+          "stack": "Java · Spring Boot · Spring Security"
+        },
+        {
+          "layer": "Capa de datos geoespacial",
+          "summary": "Historial relacional de viajes con indexado espacial para proximidad de conductores y zonas.",
+          "stack": "PostgreSQL · PostGIS"
+        },
+        {
+          "layer": "Operaciones y runtime",
+          "summary": "Dashboard de despacho en navegador y topología de despliegue contenedorizada y aislada.",
+          "stack": "Angular · TypeScript · Docker"
+        }
+      ]
+    },
+    "readmind": {
+      "index": "02",
+      "category": "Producto móvil publicado",
+      "title": "ReadMind AI",
+      "subtitle": "Plataforma de comprensión lectora en inglés impulsada por IA, publicada en Google Play.",
+      "description": "Un producto móvil de aprendizaje de idiomas construido con Flutter, Node.js, PostgreSQL y la Gemini API—que convierte lecturas en ejercicios estructurados de comprensión y retroalimentación contextual instantánea.",
+      "statusText": "Publicado en Google Play",
+      "imageAlt": "Smartphone de titanio oscuro inclinado sobre planos de vidrio ahumado translúcido mostrando una interfaz de lectura oscura con barras de resaltado cian sutiles",
+      "overview": "ReadMind AI conecta la práctica estructurada de lectura en inglés con análisis adaptativo por IA. Construido end-to-end como aplicación móvil de producción y publicado en Google Play, combina una experiencia de lectura calmada con orquestación backend confiable alrededor de la Gemini API.",
+      "highlights": [
+        {
+          "heading": "Flujos de comprensión adaptativos",
+          "detail": "Los pasajes se analizan con la Gemini API para generar preguntas dirigidas, guía de vocabulario y explicaciones claras de respuestas."
+        },
+        {
+          "heading": "Pipeline de release en producción",
+          "detail": "Empaquetado, firmado, probado y publicado en Google Play con atención a arranques rápidos y manejo confiable de estado online/offline."
+        },
+        {
+          "heading": "Orquestación de API limpia",
+          "detail": "Capa de servicio en Node.js que protege las API keys en el servidor, valida salidas en esquemas predecibles y gestiona el progreso del usuario."
+        },
+        {
+          "heading": "Persistencia estructurada de aprendizaje",
+          "detail": "PostgreSQL almacena progreso de lectura, historiales de sesión y métricas del aprendiz de forma limpia para retención a largo plazo."
+        }
+      ],
+      "architecture": [
+        {
+          "layer": "Aplicación móvil",
+          "summary": "Espacio de lectura Flutter multiplataforma con tipografía sin distracciones y flujos de cuestionarios.",
+          "stack": "Flutter · Dart · Google Play"
+        },
+        {
+          "layer": "API de aplicación",
+          "summary": "Orquestación server-side, validación de solicitudes, formateo de esquemas y manejo de sesión.",
+          "stack": "Node.js · REST API"
+        },
+        {
+          "layer": "Motor de comprensión IA",
+          "summary": "Análisis estructurado de pasajes, síntesis de preguntas y generación de explicaciones contextuales.",
+          "stack": "Gemini API"
+        },
+        {
+          "layer": "Capa de persistencia",
+          "summary": "Esquema relacional normalizado que rastrea sesiones de lectura, resultados y contenido.",
+          "stack": "PostgreSQL"
+        }
+      ]
+    }
+  }
+}

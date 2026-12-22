@@ -1,14 +1,17 @@
 export type StackFilter = "all" | "client" | "backend" | "cloud";
 
 export interface StackPillar {
-  id: string;
-  index: string;
+  id: "mobile" | "web" | "backend" | "cloud";
   category: Exclude<StackFilter, "all">;
-  title: string;
+  iconKey: "mobile" | "web" | "backend" | "cloud";
+  span: string;
+}
+
+export interface StackPillarCopy {
+  index: string;
   focus: string;
+  title: string;
   description: string;
   technologies: string[];
   practices: string[];
-  span: string;
-  iconKey: "mobile" | "web" | "backend" | "cloud";
 }

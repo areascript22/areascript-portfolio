@@ -1,16 +1,20 @@
-import { ROADMAP_FOCUS } from "../data/lab";
+import { useTranslations } from "next-intl";
+import type { RoadmapFocus } from "../types";
 
 export function RoadmapStrip() {
+  const t = useTranslations("Lab");
+  const items = t.raw("roadmapItems") as RoadmapFocus[];
+
   return (
-    <section aria-label="Certification and Engineering Roadmap" className="py-14 lg:py-16 bg-[#0B0D12] border-b border-[#1F242D]">
+    <section aria-label={t("roadmap.aria")} className="py-14 lg:py-16 bg-[#0B0D12] border-b border-[#1F242D]">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 pb-6 border-b border-[#1F242D]">
-          <h2 className="font-display text-base font-semibold text-white">Certification &amp; Technical Roadmap</h2>
-          <p className="text-xs text-slate-400">Active engineering study paths &amp; architecture priorities</p>
+          <h2 className="font-display text-base font-semibold text-white">{t("roadmap.title")}</h2>
+          <p className="text-xs text-slate-400">{t("roadmap.subtitle")}</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#1F242D]">
-          {ROADMAP_FOCUS.map((item, idx) => (
+          {items.map((item, idx) => (
             <div
               key={item.index}
               className={`py-6 md:py-7 ${idx === 0 ? "md:pr-8" : idx === 1 ? "md:px-8" : "md:pl-8"}`}

@@ -1,0 +1,61 @@
+{
+  "Metadata": {
+    "title": "AreaScript — Estudio de Ingeniería de Software y Portafolio",
+    "description": "AreaScript es un estudio de ingeniería de software y portafolio que construye aplicaciones móviles escalables, backends distribuidos y plataformas listas para la nube.",
+    "ogDescription": "Ingeniería de software y sistemas digitales escalables. Con TaxiGo, ReadMind AI, arquitectura cloud y experimentos indie."
+  },
+  "Common": {
+    "close": "Cerrar",
+    "copied": "Copiado",
+    "copyEmail": "Copiar correo",
+    "backToPortfolio": "Volver al portafolio",
+    "openEmailApp": "Abrir en app de correo",
+    "newMessage": "Nuevo mensaje"
+  },
+  "Layout": {
+    "brandAria": "Inicio de AreaScript",
+    "nav": {
+      "projects": "Proyectos",
+      "stack": "Stack",
+      "lab": "Lab",
+      "contact": "Contacto",
+      "primary": "Navegación principal",
+      "mobile": "Navegación móvil"
+    },
+    "menuOpen": "Abrir menú de navegación",
+    "menuClose": "Cerrar menú de navegación",
+    "cta": "Hablemos",
+    "footer": {
+      "rights": "© 2026 AreaScript",
+      "projects": "Proyectos",
+      "stack": "Stack",
+      "lab": "Lab"
+    },
+    "langSwitcher": {
+      "label": "Idioma",
+      "es": "ES",
+      "en": "EN"
+    }
+  },
+  "Hero": {
+    "eyebrow": "AreaScript · Estudio Independiente de Ingeniería de Software",
+    "titleLine1": "Ingeniería de Software",
+    "titleLine2": "y Sistemas Digitales Escalables.",
+    "subtitle": "Diseño y desarrollo de aplicaciones móviles multiplataforma, backends distribuidos y plataformas listas para la nube — construidas con claridad, durabilidad y escala real.",
+    "primaryCta": "Ver proyectos",
+    "secondaryCta": "Sobre AreaScript",
+    "aboutLabel": "Perfil del estudio · AreaScript",
+    "aboutTitle": "Construido como un estudio independiente de ingeniería de software.",
+    "aboutBody1": "AreaScript es el estudio personal y portafolio de ingeniería de un Ingeniero de Software enfocado en lanzar productos full-stack — combinando interfaces móviles multiplataforma, APIs backend resilientes, bases de datos espaciales e infraestructura cloud.",
+    "aboutBody2": "Con raíces en el desarrollo de juegos indie y publicaciones en Google Play, el estudio aplica esa misma obsesión por la respuesta, la claridad espacial y la ejecución end-to-end al software de negocio moderno y plataformas asistidas por IA.",
+    "aboutCta": "Iniciar una conversación",
+    "stats": {
+      "focusLabel": "Enfoque",
+      "focusValue": "Ingeniería de producto full-stack",
+      "coreLabel": "Core",
+      "coreValue": "Móvil · Backend · Cloud",
+      "infraLabel": "Filosofía",
+      "infraValue": "Sistemas claros, hechos para durar"
+    }
+  }
+}

@@ -2,14 +2,15 @@
 
 import { useState } from "react";
 import { Cloud, Database, Globe, Smartphone } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { STACK_PILLARS } from "../data/stack";
-import type { StackFilter, StackPillar } from "../types";
+import type { StackFilter, StackPillar, StackPillarCopy } from "../types";
 
-const FILTER_OPTIONS: { key: StackFilter; label: string }[] = [
-  { key: "all", label: "All Pillars" },
-  { key: "client", label: "Client & Mobile" },
-  { key: "backend", label: "Backend & Data" },
-  { key: "cloud", label: "Cloud & DevOps" },
+const FILTER_OPTIONS: { key: StackFilter; labelKey: string }[] = [
+  { key: "all", labelKey: "filters.all" },
+  { key: "client", labelKey: "filters.client" },
+  { key: "backend", labelKey: "filters.backend" },
+  { key: "cloud", labelKey: "filters.cloud" },
 ];
 
 function PillarIcon({ iconKey }: { iconKey: StackPillar["iconKey"] }) {
@@ -27,6 +28,7 @@ function PillarIcon({ iconKey }: { iconKey: StackPillar["iconKey"] }) {
 }
 
 export function StackSection() {
+  const t = useTranslations("Stack");
   const [filter, setFilter] = useState<StackFilter>("all");
 
   const visiblePillars =
@@ -37,15 +39,15 @@ export function StackSection() {
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-12 lg:mb-14">
           <div className="max-w-2xl">
-            <p className="text-sm font-medium text-[#38BDF8] mb-3">Engineering Stack &amp; Architecture</p>
+            <p className="text-sm font-medium text-[#38BDF8] mb-3">{t("eyebrow")}</p>
             <h2 className="font-display text-3xl sm:text-4xl lg:text-[42px] font-semibold leading-[1.12] tracking-[-0.025em] text-white">
-              Four core pillars built to work as one system.
+              {t("title")}
             </h2>
           </div>
 
           <div
             role="tablist"
-            aria-label="Filter engineering stack pillars"
+            aria-label={t("filters.aria")}
             className="inline-flex flex-wrap items-center gap-1 p-1 bg-[#101218] border border-[#1F242D] rounded-lg self-start lg:self-auto"
           >
             {FILTER_OPTIONS.map((option) => {
@@ -61,7 +63,7 @@ export function StackSection() {
                     isActive ? "bg-[#2B7FFF] text-white" : "text-slate-400 hover:text-white"
                   }`}
                 >
-                  {option.label}
+                  {t(option.labelKey)}
                 </button>
               );
             })}
@@ -70,6 +72,7 @@ export function StackSection() {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
           {visiblePillars.map((pillar) => {
+            const c = t.raw(`pillars.${pillar.id}`) as StackPillarCopy;
             const spanClass =
               filter === "all" ? pillar.span : visiblePillars.length === 1 ? "lg:col-span-12" : "lg:col-span-6";
 
@@ -82,28 +85,28 @@ export function StackSection() {
                   <div className="w-11 h-11 rounded-md bg-[#08090C] border border-[#1F242D] flex items-center justify-center shrink-0">
                     <PillarIcon iconKey={pillar.iconKey} />
                   </div>
-                  <span className="font-mono-tech text-xs text-slate-500">{pillar.index}</span>
+                  <span className="font-mono-tech text-xs text-slate-500">{c.index}</span>
                 </div>
 
                 <div className="mt-6">
-                  <p className="text-xs text-slate-400">{pillar.focus}</p>
+                  <p className="text-xs text-slate-400">{c.focus}</p>
                   <h3 className="mt-1.5 font-display text-xl sm:text-2xl font-semibold tracking-tight text-white">
-                    {pillar.title}
+                    {c.title}
                   </h3>
-                  <p className="mt-3 text-[15px] leading-[1.65] text-slate-300 max-w-[60ch]">{pillar.description}</p>
+                  <p className="mt-3 text-[15px] leading-[1.65] text-slate-300 max-w-[60ch]">{c.description}</p>
                 </div>
 
                 <div className="mt-6 pt-5 border-t border-[#1F242D] grid grid-cols-1 sm:grid-cols-2 gap-6">
                   <div>
-                    <p className="text-xs text-slate-500 mb-2.5">Core Technologies</p>
+                    <p className="text-xs text-slate-500 mb-2.5">{t("labels.coreTech")}</p>
                     <p className="font-mono-tech text-xs sm:text-[13px] leading-relaxed text-slate-200">
-                      {pillar.technologies.join(" · ")}
+                      {c.technologies.join(" · ")}
                     </p>
                   </div>
                   <div>
-                    <p className="text-xs text-slate-500 mb-2.5">Engineering Focus</p>
+                    <p className="text-xs text-slate-500 mb-2.5">{t("labels.focus")}</p>
                     <ul className="space-y-1.5 text-sm text-slate-400">
-                      {pillar.practices.map((practice) => (
+                      {c.practices.map((practice) => (
                         <li key={practice}>{practice}</li>
                       ))}
                     </ul>

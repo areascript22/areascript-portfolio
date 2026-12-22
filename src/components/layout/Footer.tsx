@@ -1,7 +1,9 @@
+import { useTranslations } from "next-intl";
 import { AreaScriptLogo } from "@/components/layout/AreaScriptLogo";
 import { ContactSection } from "@/features/contact";
 
 export function Footer() {
+  const t = useTranslations("Layout.footer");
   return (
     <footer id="contact" className="relative bg-[#08090C] overflow-hidden">
       <div
@@ -13,11 +15,11 @@ export function Footer() {
         <div className="mt-20 pt-8 border-t border-[#1F242D] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-xs text-slate-500">
           <AreaScriptLogo className="scale-90 origin-left opacity-90" />
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-            <a href="#projects" className="hover:text-slate-300 transition-colors">Projects</a>
-            <a href="#stack" className="hover:text-slate-300 transition-colors">Stack</a>
-            <a href="#lab" className="hover:text-slate-300 transition-colors">Lab</a>
+            <a href="#projects" className="hover:text-slate-300 transition-colors">{t("projects")}</a>
+            <a href="#stack" className="hover:text-slate-300 transition-colors">{t("stack")}</a>
+            <a href="#lab" className="hover:text-slate-300 transition-colors">{t("lab")}</a>
             <span aria-hidden="true" className="text-slate-700">·</span>
-            <span>© 2026 AreaScript</span>
+            <span>{t("rights")}</span>
           </div>
         </div>
       </div>
