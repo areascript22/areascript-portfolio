@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans, IBM_Plex_Mono, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+import { SITE } from "@/lib/constants";
 
 const dmSans = DM_Sans({
   variable: "--font-sans",
@@ -21,13 +22,11 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AreaScript — Software Engineering Studio & Portfolio",
-  description:
-    "AreaScript is a software engineering studio and portfolio building scalable mobile applications, distributed backends, and cloud-ready platforms.",
+  title: SITE.title,
+  description: SITE.description,
   openGraph: {
-    title: "AreaScript — Software Engineering Studio & Portfolio",
-    description:
-      "Engineering scalable software & digital systems. Featuring TaxiGo, ReadMind AI, cloud architecture, and indie game experiments.",
+    title: SITE.title,
+    description: SITE.openGraphDescription,
     type: "website",
   },
   twitter: {
