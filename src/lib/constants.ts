@@ -12,6 +12,6 @@ export const SITE = {
 export const IMAGES = {
   hero: "/images/hero-areas-grid.jpg",
   labBanner: "/images/indie-lab-banner.jpg",
-  readmind: "/images/projects/readmindAi/ReadMind_%20Learn_banner.png",
+  readmind: "/images/projects/readmindAi/readmind-learn-banner.png",
   taxigo: "/images/projects/taxigo/banner_taxigo.png",
 } as const;
