@@ -5,6 +5,7 @@ import { ArrowUpRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Modal, ModalHeader } from "@/components/ui/Modal";
 import type { CaseStudy, CaseStudyCopy } from "../types";
+import { PlayStoreIcon } from "./PlayStoreIcon";
 
 interface ProjectModalProps {
   project: CaseStudy | null;
@@ -89,27 +90,54 @@ export function ProjectModal({ project, onClose, onNavigateContact }: ProjectMod
                 </div>
               </div>
 
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pt-2">
-                <p className="text-sm text-slate-400">{t("modal.interest", { title: c.title })}</p>
-                <div className="flex items-center gap-3">
-                  <button
-                    type="button"
-                    onClick={onClose}
-                    className="px-4 py-2.5 text-sm font-medium text-slate-300 border border-[#1F242D] rounded-md hover:border-slate-500 hover:text-white transition-colors whitespace-nowrap shrink-0"
-                  >
-                    {t("modal.close")}
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      onClose();
-                      onNavigateContact(`${c.title}`);
-                    }}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-[#2B7FFF] rounded-md hover:bg-[#3b89ff] transition-colors whitespace-nowrap shrink-0"
-                  >
-                    <span>{t("modal.discuss")}</span>
-                    <ArrowUpRight className="w-4 h-4" />
-                  </button>
+              <div className="flex flex-col gap-5 pt-2">
+                {project.storeLinks?.length ? (
+                  <div className="flex flex-col sm:flex-row sm:items-center gap-3">
+                    <span className="text-xs font-mono-tech text-slate-500 uppercase tracking-wider">{t("store.availableOn")}</span>
+                    <div className="flex flex-wrap items-center gap-3">
+                      {project.storeLinks.map((link) => (
+                        <a
+                          key={link.id}
+                          href={link.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-2.5 px-4 py-2.5 text-sm font-medium text-slate-200 border border-[#1F242D] bg-[#101218] rounded-md hover:border-[#2B7FFF]/60 hover:text-white transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
+                        >
+                          <PlayStoreIcon className="w-4 h-4 text-[#38BDF8]" />
+                          <span>
+                            {t("store.playStore")}
+                            {project.storeLinks && project.storeLinks.length > 1 && (
+                              <span className="text-slate-400"> · {t(`store.${link.id}`)}</span>
+                            )}
+                          </span>
+                          <ArrowUpRight className="w-3.5 h-3.5 text-slate-500" />
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                ) : null}
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                  <p className="text-sm text-slate-400">{t("modal.interest", { title: c.title })}</p>
+                  <div className="flex items-center gap-3">
+                    <button
+                      type="button"
+                      onClick={onClose}
+                      className="px-4 py-2.5 text-sm font-medium text-slate-300 border border-[#1F242D] rounded-md hover:border-slate-500 hover:text-white transition-colors whitespace-nowrap shrink-0"
+                    >
+                      {t("modal.close")}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        onClose();
+                        onNavigateContact(`${c.title}`);
+                      }}
+                      className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-[#2B7FFF] rounded-md hover:bg-[#3b89ff] transition-colors whitespace-nowrap shrink-0"
+                    >
+                      <span>{t("modal.discuss")}</span>
+                      <ArrowUpRight className="w-4 h-4" />
+                    </button>
+                  </div>
                 </div>
               </div>
             </div>

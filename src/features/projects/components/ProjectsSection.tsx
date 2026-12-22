@@ -6,6 +6,7 @@ import { ArrowUpRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { CASE_STUDIES } from "../data/projects";
 import type { CaseStudy, CaseStudyCopy } from "../types";
+import { PlayStoreIcon } from "./PlayStoreIcon";
 import { ProjectModal } from "./ProjectModal";
 
 function ProjectCard({
@@ -64,7 +65,7 @@ function ProjectCard({
           ))}
         </div>
 
-        <div className="mt-auto pt-7 flex items-center justify-between">
+        <div className="mt-auto pt-7 flex items-center justify-between gap-4">
           <button
             type="button"
             onClick={() => onSelect(project)}
@@ -73,6 +74,18 @@ function ProjectCard({
             <span>{t("explore")}</span>
             <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </button>
+          {project.storeLinks?.[0] && (
+            <a
+              href={project.storeLinks[0].url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={t("store.open", { app: t(`store.${project.storeLinks[0].id}`) })}
+              className="inline-flex items-center gap-2 text-xs font-medium text-slate-300 hover:text-white border border-[#1F242D] hover:border-[#2B7FFF]/60 rounded-md px-3 py-2 transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
+            >
+              <PlayStoreIcon className="w-4 h-4 text-[#38BDF8]" />
+              <span>{t("store.playStore")}</span>
+            </a>
+          )}
         </div>
       </div>
     </article>

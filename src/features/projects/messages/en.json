@@ -12,6 +12,14 @@
     "discuss": "Discuss This System",
     "close": "Close"
   },
+  "store": {
+    "playStore": "Google Play",
+    "availableOn": "Available on",
+    "open": "Open {app} on Google Play",
+    "passenger": "Passenger",
+    "driver": "Driver",
+    "app": "App"
+  },
   "items": {
     "taxigo": {
       "index": "01",

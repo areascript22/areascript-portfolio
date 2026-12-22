@@ -9,11 +9,17 @@ export interface CaseStudyHighlight {
   detail: string;
 }
 
+export interface StoreLink {
+  id: "passenger" | "driver" | "app";
+  url: string;
+}
+
 export interface CaseStudy {
   id: "taxigo" | "readmind";
   image: string;
   techStack: string[];
   colSpan: "wide" | "narrow";
+  storeLinks?: StoreLink[];
 }
 
 export interface CaseStudyCopy {

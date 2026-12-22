@@ -6,11 +6,19 @@
   "explore": "Explorar caso de estudio",
   "modal": {
     "overview": "Resumen del sistema",
-    "highlights": "Puntos clave de ingeniería",
+    "highlights": "Puntos clave de ingenierA-a",
     "architecture": "Desglose de arquitectura",
-    "interest": "¿Te interesa la arquitectura detrás de {title}?",
+    "interest": "A�Te interesa la arquitectura detrA�s de {title}?",
     "discuss": "Hablar de este sistema",
     "close": "Cerrar"
+  },
+  "store": {
+    "playStore": "Google Play",
+    "availableOn": "Disponible en",
+    "open": "Abrir {app} en Google Play",
+    "passenger": "Pasajero",
+    "driver": "Conductor",
+    "app": "App"
   },
   "items": {
     "taxigo": {
